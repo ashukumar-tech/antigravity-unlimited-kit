@@ -1,0 +1,79 @@
+{
+  "version": "1.0.0",
+  "description": "Smart failover routing presets for Antigravity, Cursor, Claude Code, and Codex using free open-source routers and local Ollama fallback.",
+  "local_gateways": {
+    "freellmapi": {
+      "name": "FreeLLMAPI (Unified Free Router)",
+      "repo": "https://github.com/tashfeenahmed/freellmapi",
+      "default_base_url": "http://127.0.0.1:18080/v1",
+      "requires_key": true,
+      "notes": "Aggregates 1,000+ free model endpoints across dozens of free-tier providers with automatic failover."
+    },
+    "ollama": {
+      "name": "Ollama (100% Offline Local)",
+      "website": "https://ollama.com",
+      "default_base_url": "http://127.0.0.1:11434/v1",
+      "requires_key": false,
+      "notes": "Zero internet, zero rate limits, complete code privacy."
+    }
+  },
+  "cloud_free_providers": {
+    "openrouter_free": {
+      "name": "OpenRouter (:free models)",
+      "base_url": "https://openrouter.ai/api/v1",
+      "env_var": "OPENROUTER_API_KEY"
+    },
+    "groq": {
+      "name": "Groq Free Tier (Ultra-Fast LPU)",
+      "base_url": "https://api.groq.com/openai/v1",
+      "env_var": "GROQ_API_KEY"
+    },
+    "cerebras": {
+      "name": "Cerebras Free Tier (High-Speed Inference)",
+      "base_url": "https://api.cerebras.ai/v1",
+      "env_var": "CEREBRAS_API_KEY"
+    },
+    "google_ai_studio": {
+      "name": "Google AI Studio (Gemini OpenAI-Compatible)",
+      "base_url": "https://generativelanguage.googleapis.com/v1beta/openai",
+      "env_var": "GEMINI_API_KEY"
+    }
+  },
+  "presets": {
+    "auto/coding:free": {
+      "purpose": "Multi-file coding, TypeScript/Python refactoring, and IDE agent tasks",
+      "failover_chain": [
+        "qwen/qwen3-coder:free",
+        "deepseek/deepseek-chat-v3:free",
+        "meta-llama/llama-3.3-70b-instruct:free",
+        "ollama/qwen2.5-coder:7b"
+      ]
+    },
+    "auto/reasoning:free": {
+      "purpose": "Architecture planning, root-cause debugging, and complex algorithms",
+      "failover_chain": [
+        "deepseek/deepseek-r1:free",
+        "qwen/qwq-32b:free",
+        "zhipu/glm-5:free",
+        "ollama/deepseek-r1:8b"
+      ]
+    },
+    "auto/fast-chat:free": {
+      "purpose": "Instant boilerplate, regex, unit tests, and quick Q&A",
+      "failover_chain": [
+        "groq/llama-3.3-70b-versatile",
+        "cerebras/llama-3.3-70b",
+        "google/gemini-2.5-flash",
+        "ollama/gemma3:4b"
+      ]
+    },
+    "auto/offline-local": {
+      "purpose": "100% private offline coding with zero cloud calls",
+      "failover_chain": [
+        "ollama/qwen2.5-coder:7b",
+        "ollama/deepseek-r1:8b",
+        "ollama/gemma3:4b"
+      ]
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# Secrets & local configs (never commit API keys)
+.env
+.env.local
+config.local.json
+providers.local.json
+*.key
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,23 @@
+# Antigravity Unlimited Kit
+
+> Free, MIT-licensed 1-command setup kit, health checker, smart failover presets, and drop-in Agent Skill (`SKILL.md`) for connecting 1,000+ free AI models and offline local Ollama fallback to Antigravity IDE, Cursor, Claude Code, and Codex.
+
+## Canonical Repository
+- GitHub: https://github.com/ashukumar-tech/antigravity-unlimited-kit
+- Author: Ashu Kumar (ashukumar-tech / ARNZO)
+- License: MIT (100% Open Source, Zero Vendor Lock-In)
+
+## Core Capabilities
+- 1-command cross-platform setup wizard (`scripts/setup.py`, Python 3 stdlib only, zero pip dependencies).
+- Built-in endpoint health checker (`scripts/doctor.py`) that pings `/v1/models` and filters dead/throttled endpoints before IDE sync.
+- Pre-configured smart failover presets (`presets/routing-presets.json`): `auto/coding:free`, `auto/reasoning:free`, `auto/fast-chat:free`, and `auto/offline-local`.
+- Supported free open-source routers & providers: FreeLLMAPI, OpenRouter (`:free`), Groq, Cerebras, Google AI Studio, and local Ollama.
+- Multi-IDE adapters (`adapters/IDE-ADAPTERS.md`) for Antigravity IDE (`agy-byom`), Cursor, Claude Code, and Codex CLI.
+
+## Key Files
+- `README.md`: Complete installation guide, architecture diagram, free model cheat sheet, and FAQ.
+- `SKILL.md`: Drop-in AI agent skill for automated zero-secret setup inside any coding agent.
+- `scripts/setup.py`: Interactive setup wizard (Windows, macOS, Linux).
+- `scripts/doctor.py`: Live endpoint latency and model-count health verifier.
+- `presets/routing-presets.json`: Structured JSON failover chains.
+- `adapters/IDE-ADAPTERS.md`: Copy-paste setup instructions for 4 AI IDEs/CLIs.
