@@ -148,7 +148,10 @@ No. Both `scripts/setup.py` and `SKILL.md` strictly read keys from process envir
 
 ## Related Open-Source Projects by Ashu Kumar
 
-- [**universal-seo-skill**](https://github.com/ashukumar-tech/universal-seo-skill) — Free, agent-agnostic SEO, AEO & GEO audit suite (21 sub-skills, 15 specialist agents, 45+ Python scripts) for every AI tool.
+- [**universal-video-skill**](https://github.com/ashukumar-tech/universal-video-skill) — Modular Remotion skill for animated 9:16 Reels, Shorts & 16:9 demos (`v2.0.0`).
+- [**universal-horror-reel-skill**](https://github.com/ashukumar-tech/universal-horror-reel-skill) — Zero-cost Dual-Engine 3D Indian Horror Reels & Shorts skill (Three.js + Blender EEVEE/Cycles, `v1.1.0`).
+- [**universal-game-skill**](https://github.com/ashukumar-tech/universal-game-skill) — Playable 2D/3D browser games + 9:16 game-trailer Reels (`v1.0.0`).
+- [**universal-seo-skill**](https://github.com/ashukumar-tech/universal-seo-skill) — Free, agent-agnostic SEO, AEO & GEO audit suite (21 sub-skills, 15 specialist agents, 46 Python scripts) for every AI tool.
 
 ---
 
