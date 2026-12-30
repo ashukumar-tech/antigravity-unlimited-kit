@@ -152,6 +152,7 @@ No. Both `scripts/setup.py` and `SKILL.md` strictly read keys from process envir
 - [**universal-horror-reel-skill**](https://github.com/ashukumar-tech/universal-horror-reel-skill) — Zero-cost Dual-Engine 3D Indian Horror Reels & Shorts skill (Three.js + Blender EEVEE/Cycles, `v1.1.0`).
 - [**universal-game-skill**](https://github.com/ashukumar-tech/universal-game-skill) — Playable 2D/3D browser games + 9:16 game-trailer Reels (`v1.0.0`).
 - [**universal-seo-skill**](https://github.com/ashukumar-tech/universal-seo-skill) — Free, agent-agnostic SEO, AEO & GEO audit suite (21 sub-skills, 15 specialist agents, 46 Python scripts) for every AI tool.
+- [**premium-site-audit-skill**](https://github.com/ashukumar-tech/premium-site-audit-skill) — 12-point UI polish & interaction audit (`/24`) with zero-dependency Python scanner & micro-interaction patterns (`v1.0.0`).
 
 ---
 
